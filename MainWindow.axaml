@@ -3,7 +3,25 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Width="500" Height="600" Background="Chocolate"
+        WindowStartupLocation="CenterScreen"
         x:Class="Avalonia_UI_Code_Behind_Examples.MainWindow"
         Title="Avalonia_UI_Code_Behind_Examples">
-    Welcome to Avalonia!
+    
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="10">
+            <Border CornerRadius="10" Width="200" Height="200" BorderBrush="DarkRed" BorderThickness="3" Background="Coral">
+                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center"  Spacing="5">
+                    <RadioButton GroupName="RadioGroup"
+                             Content="First Option"
+                             IsCheckedChanged="OnSelected"/>
+                    <RadioButton GroupName="RadioGroup"
+                             Content="Second Option"
+                             IsCheckedChanged="OnSelected"/>
+                    <RadioButton GroupName="RadioGroup"
+                                 Content="Third Option"
+                                 IsCheckedChanged="OnSelected"/>
+                </StackPanel>
+            </Border>
+            <TextBlock Name="SelectionText"/>
+        </StackPanel>
 </Window>
