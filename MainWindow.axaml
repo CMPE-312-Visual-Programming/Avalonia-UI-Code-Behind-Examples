@@ -3,7 +3,14 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Width="600" Height="800" Background="Chocolate"
+        WindowStartupLocation="CenterScreen"
         x:Class="Avalonia_UI_Code_Behind_Examples.MainWindow"
         Title="Avalonia_UI_Code_Behind_Examples">
-    Welcome to Avalonia!
+    
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="10">
+                <ComboBox Name="MyComboBox" VerticalAlignment="Center"/>
+                <Button Content="Assign" Click="OnAssign" VerticalAlignment="Center"/>
+                <ListBox Name="MyList" VerticalAlignment="Center" Background="CornflowerBlue" Width="200" Height="300"/>
+        </StackPanel>
 </Window>
