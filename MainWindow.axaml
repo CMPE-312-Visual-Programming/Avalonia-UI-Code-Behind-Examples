@@ -3,7 +3,11 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Width="300" Height="200" Background="Chocolate"
+        WindowStartupLocation="CenterScreen"
         x:Class="Avalonia_UI_Code_Behind_Examples.MainWindow"
         Title="Avalonia_UI_Code_Behind_Examples">
-    Welcome to Avalonia!
+    
+        <CheckBox Name="MyCheckBox" IsThreeState="True" IsChecked="False" VerticalAlignment="Center" HorizontalAlignment="Center" IsCheckedChanged="OnCheckedChange"/>
+
 </Window>
